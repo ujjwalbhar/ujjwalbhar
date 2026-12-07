@@ -66,11 +66,7 @@ I design and ship **production full-stack SaaS platforms, high-concurrency Pytho
 ### 📈 GitHub Activity
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=ujjwalbhar&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwalbhar&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
-<div align="center">
+  <img height="165em" src="./assets/stack-telemetry.svg" alt="Codebase Language Telemetry" />
   <img height="165em" src="https://streak-stats.demolab.com?user=ujjwalbhar&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
