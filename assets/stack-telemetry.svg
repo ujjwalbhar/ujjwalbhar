@@ -1,0 +1,25 @@
+<svg width="495" height="165" viewBox="0 0 495 165" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="barClip"><rect x="28" y="56" width="439" height="12" rx="6"/></clipPath>
+  </defs>
+  <rect width="495" height="165" rx="4.5" fill="#1A1B27"/>
+  <text x="28" y="36" fill="#70A5FD" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="17" font-weight="700">Codebase Language Telemetry (Public + Private)</text>
+  <g clip-path="url(#barClip)">
+    <rect x="28.00" y="56" width="258.23" height="12" fill="#3178C6"/>
+    <rect x="286.23" y="56" width="75.79" height="12" fill="#00B4AB"/>
+    <rect x="362.02" y="56" width="47.84" height="12" fill="#FACC15"/>
+    <rect x="409.86" y="56" width="35.08" height="12" fill="#A855F7"/>
+    <rect x="444.94" y="56" width="22.06" height="12" fill="#FB7185"/>
+  </g>
+  <circle cx="34" cy="94" r="5.5" fill="#3178C6"/>
+  <text x="46" y="98" fill="#A9B1D6" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600">TypeScript <tspan fill="#7AA2F7" font-weight="400">58.8%</tspan></text>
+  <circle cx="191" cy="94" r="5.5" fill="#00B4AB"/>
+  <text x="203" y="98" fill="#A9B1D6" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600">Dart <tspan fill="#7AA2F7" font-weight="400">17.3%</tspan></text>
+  <circle cx="348" cy="94" r="5.5" fill="#FACC15"/>
+  <text x="360" y="98" fill="#A9B1D6" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600">JavaScript <tspan fill="#7AA2F7" font-weight="400">10.9%</tspan></text>
+  <circle cx="34" cy="128" r="5.5" fill="#A855F7"/>
+  <text x="46" y="132" fill="#A9B1D6" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600">CSS <tspan fill="#7AA2F7" font-weight="400">8.0%</tspan></text>
+  <circle cx="191" cy="128" r="5.5" fill="#FB7185"/>
+  <text x="203" y="132" fill="#A9B1D6" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="600">HTML <tspan fill="#7AA2F7" font-weight="400">5.0%</tspan></text>
+  <text x="342" y="132" fill="#38BDAE" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" font-weight="700">24 Active Repositories</text>
+</svg>
